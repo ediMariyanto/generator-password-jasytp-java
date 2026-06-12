@@ -1,0 +1,20 @@
+
+----ENVIRONMENT-----------------
+
+Runtime: Microsoft OpenJDK 64-Bit Server VM 21.0.9+10-LTS 
+
+
+
+----ARGUMENTS-------------------
+
+input: dbafd627101416b4ed90b2fa45c3ec812f52609dbcd55e28b278f97dcd131951
+password: C4kr4T3ch123456!#
+algorithm: PBEWithMD5AndDES
+
+
+
+----OUTPUT----------------------
+
+XL5RMD8q37Uv/8+CPEND0ifK2PtePnJlSxh+rhaILmsLb4iouev/DTbel7YT8S6gKbwbGizGL2S3F4YTju8jFDTBaiNt4RMOMd1zzPNGA7k=
+
+
